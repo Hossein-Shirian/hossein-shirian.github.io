@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.hosseinshirian.atlas",
-        "sha256_cert_fingerprints": ["C8:6B:46:0A:EF:9E:50:27:88:78:32:9F:53:2A:F0:9A:90:DC:F2:C0:9F:51:B0:21:37:0D:C2:7D:DC:B9:0A:F9"]
-      }
-    }]
